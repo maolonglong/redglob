@@ -6,7 +6,7 @@ require (
 	github.com/bmatcuk/doublestar/v4 v4.10.7
 	github.com/gobwas/glob v1.1.0
 	github.com/maolonglong/redglob v0.0.0
-	github.com/tidwall/match v1.2.0
+	github.com/tidwall/match v1.2.2
 )
 
 replace github.com/maolonglong/redglob => ..
